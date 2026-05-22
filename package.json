@@ -1,0 +1,14 @@
+{
+  "name": "githubactions-pipeline",
+  "version": "1.0.0",
+  "description": "this is pipeline project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Kuldeep Sharma",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
